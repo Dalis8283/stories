@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="book.png">
+    <title>The Family Tradition: Picture Day</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #CD853F 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #2c1810;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 248, 240, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(to right, #8B4513, #A0522D);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '🍂';
+            position: absolute;
+            font-size: 100px;
+            opacity: 0.1;
+            top: -20px;
+            left: 20px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .header::after {
+            content: '🦃';
+            position: absolute;
+            font-size: 80px;
+            opacity: 0.1;
+            bottom: -10px;
+            right: 30px;
+            animation: float 5s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        h1 {
+            color: #fff8dc;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .author {
+            color: #ffd89b;
+            font-style: italic;
+            font-size: 1.1em;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .overview {
+            background: linear-gradient(to bottom, #fff8dc, #faebd7);
+            padding: 25px;
+            border-left: 5px solid #8B4513;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .overview h2 {
+            color: #8B4513;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .overview h2::before {
+            content: '🍁';
+            font-size: 1.2em;
+        }
+
+        .overview p {
+            line-height: 1.8;
+            color: #4a3728;
+            text-align: justify;
+        }
+
+        .story-content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: inset 0 0 20px rgba(139, 69, 19, 0.05);
+        }
+
+        .story-content h3 {
+            color: #8B4513;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #CD853F;
+            padding-bottom: 10px;
+        }
+
+        .story-content p {
+            line-height: 1.9;
+            margin-bottom: 20px;
+            text-align: justify;
+            color: #3a2a1f;
+        }
+
+        .decorative-divider {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.5em;
+            color: #CD853F;
+        }
+
+        .footer {
+            background: #8B4513;
+            padding: 20px;
+            text-align: center;
+            color: #fff8dc;
+            font-size: 0.9em;
+        }
+
+        /* Autumn leaves decoration */
+        .leaf {
+            position: fixed;
+            top: -50px;
+            animation: fall linear infinite;
+            pointer-events: none;
+            font-size: 30px;
+            z-index: 0;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px 15px;
+            }
+            
+            .overview, .story-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Family Tradition Picture Day 04d</h1>
+            <p class="author">by SuperEvil</p>
+        </div>
+
+        <div class="content">
+            <div class="overview">
+                <h2>Description</h2>
+                <p>
+                    After a heated argument where then 8-year-old Julie refuses to wear the
+                    new dress her mom bought for their family Christmas portrait, her mom
+                    makes her choose. Either she can wear the dress, or she can go naked
+                    for the picture, but if she goes naked, she'll have to go naked for
+                    every Christmas portrait from then on. Julie decides to go naked, a
+                    choice she will come to regret more and more as the years go on.
+                </p>
+            </div>
+
+            <div class="story-content">
+                <h3>Chapter 4d</h3>
+<p>"Excuse me, young lady! Just what in the hell do you think you're doing?!" I looked up, and saw a middle-aged, broad shouldered woman staring daggers at me! Her hair was pulled back so tight it made her face look like a stretched-out piece of plastic. She was wearing a blue vest just like Kevin's, but hers had a name tag that said "Manager Carol." Oh god, it was the store manager! And she looked mad. Really, really mad. Her eyes were all wide and bulgy, and her cheeks were all red, and she was pointing her finger right at me. I could see a vein throbbing in her forehead. I felt like I was about to get spanked, like a little kid who had been caught stealing candy.</p>
+<p>"I... I..." I stammered, trying to find the right words to explain. But what could I say? That I was naked because it was picture day? That I was here with my mom and my crush and my evil cousin, trying to find a bra that I couldn't even try on? It sounded insane, even to me. I just stood there, frozen, my mouth hanging open, while she glared at me.</p>
+<p>"You can't just walk around my store like that!" she yelled, making me jump. "This is a respectable establishment! We have rules! And you're breaking them! Where are your parents? Who let you in like this? This is unacceptable! You're disturbing the other customers! You're... you're indecent!" She spat out the last word like it was poison, and I felt my face flush with heat.</p>
+<p>"Where are your clothes, young lady?" She demanded, and then suddenly she smacked my ass! The sting was sharp and shocking and my whole body jolted! I squealed, jumping back a little, and everyone gasped! I didn't know what to do! She was spanking me like I was a little kid, right there in the middle of the store! I couldn't believe this was happening!</p>
+<p>"Ow!" I cried, rubbing my cheek. "You can't do that! That's assault!" I wanted to sound brave, but my voice was all shaky and high-pitched.</p>
+<p>"Ma'am, it's picture day," I heard Katelyn's voice, and I turned to see her coming up behind me, trying to explain. "It's a tradition in our family. Julie's not doing anything wrong. She's just... she's just being herself today. I know her. She's harmless."</p>
+<p>"Picture day?" Carol's eyes narrowed. "What the hell is that?" she huffed. "Some kind of nudist cult? Well, we don't allow that kind of nonsense here! This is a family-friendly store, not a strip club! And as for you," she said, turning her glare to Katelyn.</p>
+<p>"It's a... it's a family tradition," I said, my voice cracking with emotion. "My mom... she made me... she said I had to be naked all day."</p>
+<p>"Oh, you poor dear," Carol said, her voice dripping with sarcasm. She rolled her eyes so hard, I thought they might get stuck. "Your mom made you walk around naked? How awful for you. Kevin, get security. We're throwing this... this... hussy... out of my store."</p>
+<p>"No, wait," Kevin said, his voice a little shaky. "She's telling the truth. Her mom is right over there. She'll explain everything."</p>
+<p>I looked over to where he was pointing, and saw my mom and my aunt, standing a few feet away. They must have heard the commotion and came to see what was going on. My mom had a concerned look on her face, while my aunt was biting her lip, trying not to laugh. My brothers were right behind them, their faces a mixture of worry and excitement. They were probably enjoying the show, the jerks.</p>
+<p>"Is there a problem here?" Mom asked, walking over to us, her voice calm but firm. "Why are you yelling at my daughter?"</p>
+<p>"This... this... child," Carol said, gesturing at me like I was some kind of stray animal. "Is walking around my store without any clothes on! That's against the rules, and it's indecent! She's disturbing the peace, and I want her out of here!"</p>
+<p>My momma just folded her arms, with a smirk. "Show me the rule," she said. "Show me where it says that my daughter can't be naked in your store."</p>
+<p>Carol huffed, and puffed, and looked around, but she couldn't find anything. She didn't have a sign, or a pamphlet, or anything to back up her claim. She just looked stupid, and angry, and flustered. I felt a surge of vindication, and a little bit of pride.</p>
+<p>Carol looked like she was about to explode. She was literally vibrating with rage, and I was a little afraid she was going to have a heart attack. "I... I... I'm calling the police," she sputtered. "This is... this is... indecent exposure! And I'm going to have you all arrested!"</p>
+<p>"Oh, I don't think you'll be doing that," my mom said, her voice a little too sweet. "Because if you do, I'll have to call my lawyer. And he'll have to call the news stations. And then everyone will know how you assaulted a minor. Right here. In the middle of your store." She gestured to me, and then to her own face. "I saw you. You hit her. I have a witness." She pointed at Kevin and Katelyn, who just nodded.</p>
+<p>Carol's face turned white as a sheet. She opened her mouth, but no words came out. She knew she was trapped. She couldn't call the cops, and she couldn't make me leave. She just stood there, fuming, while my momma smiled.</p>
+<p>"Kevin, keep her... try to keep her in less visible areas of the store," she said through gritted teeth.</p>
+<p>"Yes, ma'am," Kevin said, looking a little relieved. "Come on, Julie, let's go look at some more bras." He offered me his arm, and I took it, feeling a little giddy. I had won. I had beaten the mean lady, and I was still naked, and still shopping. It felt like a small victory, but I'd take it.</p>
+<p>Katelyn followed us, still grinning. "That was awesome, Julie," she whispered as we walked back to the lingerie section. "You really showed her. She's probably never been owned like that in her life." She looked at me with a weird bit of admiration.</p>
+<p>I wanted to tell her to shut up, but I couldn't help but smile. I felt like I had some power again. Like I was in control, at least a little. Maybe this day wasn't so bad after all. As I walked beside Kevin, my bare skin brushing against his clothed arm, I felt a little thrill of excitement.</p>
+<p>"So, let's get back to clothes shopping," Katelyn said, skipping ahead of us. "Let's see what else they have here... oh, this is nice!" She pulled out a skimpy little black dress, with a low neckline and a short hem. "It would look great on me. Don't you think so, Julie?" She held it up against her body, and posed a little.</p>
+<p>"Yeah, sure," I said, shrugging, but a jealous pang hit me. I wished I could wear something like that. Something cute and sexy, something that made me feel pretty. But I knew I couldn't. Not today. I had to be naked. And that sucked.</p>
+<p>"What about this?" Katelyn asked, pulling out another dress, this one pink and flowery. "This would suit you. Too bad you can't try it on." She stuck her tongue out at me, and I gave her a big glare. She was trying to get under my skin again, but I wasn't going to let her get to me. I still had some pride, and Kevin was right there, giving me a supportive smile.</p>
+<p>Katelyn pouted a little, seeing she wasn't getting the usual rise out of me. She looked around for a second, then her eyes lit up. She grabbed a hanger with a pair of shorts and a top, then stepped into the changing room. "Be right back."</p>
+<p>"Hey! What are you doing?" I called after her, but she just giggled and closed the curtain. I rolled my eyes, but I couldn't help but feel a little curious. What was she up to?</p>
+<p>We waited for a few minutes, and then the curtain opened. My jaw dropped. Katelyn stepped out, wearing the tiny pair of shorts and crop top, strutting towards Kevin like she owned him. The shorts were so small they barely covered her butt, and the top was so tight it showed off her tiny boobs. She looked like a model, or a pop star, and I felt a surge of envy and resentment. She was gorgeous, she knew it, and she was showing it off.</p>
+<p>"What do you think, Kevin?" she asked, twirling around. "Do I look good? Does it fit me well?" She batted her eyelashes at him, and he blushed. He looked like he didn't know what to say, and that made me even madder.</p>
+<p>"Uh, yeah, you look... great," he said, swallowing hard. His eyes were glued to her body, and I felt a pang of hurt. Why was he looking at her like that? Didn't he like me? Didn't he just take pictures of me, naked and wet and moaning? Didn't that mean anything to him?</p>
+<p>"Thanks," Katelyn said, smirking at me. She knew what she was doing. She was trying to make me jealous, and it was working. She knew I wanted Kevin's attention, and she was stealing it. She was being a total bitch, and I wanted to slap her.</p>
+<p>"Kevin, have you ever seen this?" she asked, lifting up the hem of her top a fraction of an inch. "It's like a preview of something really good. Something that's worth paying for." She looked at me, and winked. "You know, unlike some people, who just give it away for free." She laughed, and I felt my blood boil.</p>
+<p>"What's that supposed to mean?" I snapped, stepping forward. I was not going to let her talk to me like that. Not in front of Kevin.</p>
+<p>"Oh, nothing," she said, feigning innocence. "I'm just saying, some of us have more class than others. Some of us know how to be sexy without being slutty. Some of us know how to tease, without revealing everything. You know, like this." She turned around, and bent over, giving Kevin a clear view of her ass, covered only by the thin fabric of her shorts. She wiggled it a little, and I heard him gasp.</p>
+<p>"That's enough, Katelyn," I said, grabbing her arm and pulling her up. I was so angry, I could barely think straight. I wanted to rip off her clothes and make her feel as naked and humiliated as I did. I wanted to show her how it felt to be exposed, judged, and desired. And then, a thought hit me. A wicked, wonderful thought. I knew how to get her back. I knew how to turn the tables on her, and make her regret messing with me.</p>
+<p>I smiled, and she looked at me, confused. "What are you smiling at?" she asked, suspicious.</p>
+<p>"Nothing," I said, letting go of her arm. "I just realized something. You're right, Katelyn. You're so hot, and so confident. You deserve to show off your body. In fact, you should try on something even sexier. Something that would make Kevin's jaw drop. Something that would make him forget all about me." I looked at him, and he was staring at me, his eyes wide. He looked intrigued, and that made me feel a little better.</p>
+<p>"Like what?" Katelyn asked, narrowing her eyes. She was curious, but also wary. She could tell I was up to something, but she couldn't resist the bait.</p>
+<p>"Like this," I said, grabbing a tiny bikini from the rack. It was a string bikini, with barely any fabric at all. "Try this on. I'm sure it will fit you perfectly. And I'm sure Kevin will love it."</p>
+<p>She looked at the bikini, and then at me, and then at Kevin. She hesitated for a second, but then she snatched it from my hand with a smirk. "Fine," she said. "I'll do it. But only because I know I'll look amazing in it. And you'll just have to watch, and wish you could wear it too." She stuck her tongue out at me again, and went back into the changing room.</p>
+<p>I waited, my heart pounding, my palms sweating. I was nervous, but also excited. I was about to do something crazy, something risky, but I felt like I had to. I had to get back at her, for all teasing and taunting. I had to show her that I wasn't the same girl she used to push around. I had to show her, and Kevin, that I was not to be messed with.</p>
+<p>I peeked through the gap in the curtain, and saw her pulling down her shorts, her back to me. She was wearing a lacy black thong, which she hooked her thumbs into and slid down her legs. Her little butt was right there, round and firm, and I had to stop myself from reaching out and smacking it. She stepped out of her panties, and kicked them to the side. Then she pulled her top over her head, and dropped it on the floor. She was naked, and I felt a rush of adrenaline. She was going to put on that tiny bikini and second, so I had to act fast.</p>
+<p>I took a deep breath, and then I pushed the curtain aside, and grabbed her by the shoulders. "Hey!" she screamed, surprised. "What are you doing? Let go of me!" She tried to cover herself with her hands, but I held her tight, and pulled her out of the changing room.</p>
+<p>"Surprise," I said, grinning. "You wanted to be sexy? You wanted to tease? Well, here you go. Now you're totally naked and sexy in front of Kevin!"</p>
+<p>She gasped, and tried to twist away from me, but I held her still. She was exposed, completely, in the middle of the store, just like I was. Her little boobs, her perky nipples, her smooth belly, her shaved pussy, everything was on display. And Kevin was staring, his mouth open, his eyes wide. He was seeing her naked, for the first time, and I felt a surge of triumph.</p>
+<p>"Julie! You can't do this! Let me go!" she cried, struggling. But I had the element of surprise. I dragged her out of the changing room, and into the aisle, where anyone could see us.</p>
+<p>"What's going on?" A familiar voice asked. I looked up, and saw Rachel, one of Katelyn's best friends. She was standing there, with a few other boys and girls from our school, holding shopping bags. They were all looking at us, shocked and curious.</p>
+<p>"Oh, hi, Rachel," I said, trying to sound casual. "Just giving my cousin a little taste of her own medicine. She wanted to try on some sexy clothes, and I thought she should have the chance to try going without them too."</p>
+<p>Katelyn looked at her friends, her face red and panicky. I recognized some of them from school too. There was Brian, a boy who had taken our picture last year, at the church. He had a huge grin on his face, like he was enjoying the show. There was also Sarah, who was in our yearbook committee, and Jessica, who was in our choir. They were all staring at Katelyn, with a mixture of surprise, amusement, and pity.</p>
+<p>"Katelyn! What are you doing?" Rachel exclaimed, covering her mouth. "Are you doing picture day with your cousin again?" She looked at me, and shook her head. "You girls are crazy. And weird. And kind of cool."</p>
+<p>"Rachel, help me!" Katelyn begged, trying to cover herself with her hands. "Julie's gone nuts! She's forcing me to be naked! Make her stop!"</p>
+<p>"Sorry, but I'm not taking sides," Rachel said, shrugging. "This is family stuff, and I don't want to get in the middle of it. Besides, you look great." She gave me a thumbs up, and I smiled. "You're not afraid to show off those tiny titties!"</p>
+<p>I felt a sense of camaraderie with her, even though she was Katelyn's friend. She understood the game, and she was playing along. She knew what it was like to be a girl, and to deal with the pressure of looks and expectations. She wasn't judging us, she was just having fun.</p>
+<p>Katelyn finally managed to break free from my grasp, and she ran back to the changing room, screaming. I laughed, feeling a wave of relief and satisfaction. I had done it. I had gotten her back. I had made her feel what I felt, and I had shown her who was boss. And I had done it in front of her friends, and Kevin. It was perfect.</p>
+<p>Kevin looked at me, his eyes sparkling with awe and respect. "That was... that was amazing," he said, shaking his head. "You are something else, Julie. You're not just pretty, you're... you're awesome. And you've got bigger tits than your cousin too. I thought she was older?" He smiled, and I felt my heart skip a beat. He was impressed. He liked me. He thought I was awesome. And he thought my tits were bigger and better than hers.</p>
+<p>"Thanks," I said, smiling shyly. "She deserved it. She's been mean to me for so long. I just had to... you know, teach her a lesson."</p>
+<p>"Yeah, you sure did," Kevin said, nodding.</p>
+<p>"Hey, let's ditch Katelyn while we can. Come on, I have something I need to buy," I told him, grabbing his hand and leading him away from the scene. I didn't want to stick around and see Katelyn's reaction when she came out of the changing room. I was satisfied with my revenge, and I didn't want to ruin it with a fight. I just wanted to enjoy my moment, with Kevin.</p>
+
+                <div class="decorative-divider">🍂 🍁 🍂</div>
+
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Copyright 2024 by SuperEvil, all rights reserved</p>
+        </div>
+    </div>
+
+    <script>
+        // Create falling leaves animation
+        function createLeaf() {
+            const leaf = document.createElement('div');
+            leaf.className = 'leaf';
+            leaf.innerHTML = Math.random() > 0.5 ? '🍂' : '🍁';
+            leaf.style.left = Math.random() * 100 + '%';
+            leaf.style.animationDuration = (Math.random() * 10 + 15) + 's';
+            leaf.style.opacity = Math.random() * 0.5 + 0.3;
+            document.body.appendChild(leaf);
+
+            setTimeout(() => {
+                leaf.remove();
+            }, 25000);
+        }
+
+        // Generate leaves periodically
+        setInterval(createLeaf, 3000);
+        
+        // Create initial leaves
+        for (let i = 0; i < 5; i++) {
+            setTimeout(createLeaf, i * 600);
+        }
+    </script>
+</body>
+</html>

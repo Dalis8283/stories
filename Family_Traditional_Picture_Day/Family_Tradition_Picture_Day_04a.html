@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="book.png">
+    <title>The Family Tradition: Picture Day</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #CD853F 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #2c1810;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 248, 240, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(to right, #8B4513, #A0522D);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '🍂';
+            position: absolute;
+            font-size: 100px;
+            opacity: 0.1;
+            top: -20px;
+            left: 20px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .header::after {
+            content: '🦃';
+            position: absolute;
+            font-size: 80px;
+            opacity: 0.1;
+            bottom: -10px;
+            right: 30px;
+            animation: float 5s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        h1 {
+            color: #fff8dc;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .author {
+            color: #ffd89b;
+            font-style: italic;
+            font-size: 1.1em;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .overview {
+            background: linear-gradient(to bottom, #fff8dc, #faebd7);
+            padding: 25px;
+            border-left: 5px solid #8B4513;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .overview h2 {
+            color: #8B4513;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .overview h2::before {
+            content: '🍁';
+            font-size: 1.2em;
+        }
+
+        .overview p {
+            line-height: 1.8;
+            color: #4a3728;
+            text-align: justify;
+        }
+
+        .story-content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: inset 0 0 20px rgba(139, 69, 19, 0.05);
+        }
+
+        .story-content h3 {
+            color: #8B4513;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #CD853F;
+            padding-bottom: 10px;
+        }
+
+        .story-content p {
+            line-height: 1.9;
+            margin-bottom: 20px;
+            text-align: justify;
+            color: #3a2a1f;
+        }
+
+        .decorative-divider {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.5em;
+            color: #CD853F;
+        }
+
+        .footer {
+            background: #8B4513;
+            padding: 20px;
+            text-align: center;
+            color: #fff8dc;
+            font-size: 0.9em;
+        }
+
+        /* Autumn leaves decoration */
+        .leaf {
+            position: fixed;
+            top: -50px;
+            animation: fall linear infinite;
+            pointer-events: none;
+            font-size: 30px;
+            z-index: 0;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px 15px;
+            }
+            
+            .overview, .story-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Family Tradition Picture Day 04a</h1>
+            <p class="author">by SuperEvil</p>
+        </div>
+
+        <div class="content">
+            <div class="overview">
+                <h2>Description</h2>
+                <p>
+                    After a heated argument where then 8-year-old Julie refuses to wear the
+                    new dress her mom bought for their family Christmas portrait, her mom
+                    makes her choose. Either she can wear the dress, or she can go naked
+                    for the picture, but if she goes naked, she'll have to go naked for
+                    every Christmas portrait from then on. Julie decides to go naked, a
+                    choice she will come to regret more and more as the years go on.
+                </p>
+            </div>
+
+            <div class="story-content">
+                <h3>Chapter 4a</h3>
+<p>Remember all that confidence I told you about from last year? Well, forget it. At 15, I had what was probably the most embarrassing picture day of my whole life! It was like everything I learned about being in control just went right out the window. All that power I felt after the food drive? Gone. Poof! Just like that.</p>
+<p>It all started like any other picture day. Momma came in to wake me up, and she had this big, bright smile on her face. "Good morning, my beautiful girl!" she sang, bouncing onto my bed. "Are you ready for another picture day?"</p>
+<p>I groaned, pulling my pillow over my head. "Mom, it's too early! I'm a teenager and need my sleep," I whined at her. "It's only," I looked at the digital clock on my nightstand, "6 o'clock in the morning!"</p>
+<p>"Oh, nonsense," she said, pulling the pillow away from my face. "It's a special day, and you don't want to be late. We've got a big day ahead of us!"</p>
+<p>"What are you even talking about?" I grumbled, rubbing my eyes. I still didn't remember it was picture day until she said this.</p>
+<p>"It's picture day, silly! And this year is a special year." She winked at me, and I felt a knot form in my stomach.</p>
+<p>"Oh," I said, my voice small. "Yeah, ok." I sat up, stretching my arms over my head, my pajama shirt riding up to reveal my flat stomach.</p>
+<p>"Now, you know what that means," Mom said, her voice soft and gentle. "It's time to take off your clothes."</p>
+<p>I sighed, knowing there was no use in arguing with her. I had learned my lesson a long time ago. "Fine," I mumbled, pulling my shirt over my head.</p>
+<p>"That's my girl," she said, her voice full of pride. "Now, the bottoms, too."</p>
+<p>I lifted my butt to slide my panties down my hips, and then I was naked, just like that. Mom smiled at me, her eyes roaming over my body like she was appraising a piece of art. I had to admit, I looked good, all things considered. I had grown a lot over the past year, and my body was looking a lot more like a woman's and less like a little girl's. I had real curves now, and my breasts had filled out a lot more, and my hips had widened. I was still slender, but there was a definite softness to my body that hadn't been there before.</p>
+<p>"You're growing up so fast," Mom said, her voice a little wistful. "You're becoming a beautiful young woman, Julie. And I'm so proud of the woman you're becoming. What cup size are you up to anyway? It looks like you're starting to give me a run for my money," she giggled, a sound that sent a shiver down my spine.</p>
+<p>"I don't know," I mumbled, feeling a little self-conscious. "I think I'm a D cup now," I answered her, puffing out my cheeks on the letter D with embarrassment.</p>
+<p>"Wow, a D cup," she said, her eyes wide. "That's impressive. You're going to be a very popular girl with the boys, if you aren't already." She paused, looking at my naked body with a thoughtful expression. "You know, I think we should do something a little different this year. Something special."</p>
+<p>"What do you mean?" I asked, my heart starting to beat a little faster. I had a bad feeling about this.</p>
+<p>"Well," Mom said, her voice full of excitement. "You're fifteen now, and you're growing up so fast. I think it's time we started showing off a little more of your... mature side."</p>
+<p>"What are you talking about?" I asked, my voice trembling a little.</p>
+<p>"Your body is changing, Julie," Mom said, her voice soft and gentle. "You're becoming a woman, and I think it's time we started celebrating that. I want to get some pictures of you in your most natural state, without any of the inhibitions that come with being a little girl." She smiled at me, her eyes bright with excitement. "I want to get some pictures of you... playing with yourself."</p>
+<p>"What?!" I exclaimed, my cheeks burning with embarrassment. "Mom, no! I can't do that! Not in front of you! Not in front of Dad! Not in front of the boys!"</p>
+<p>"Oh, come on, Julie," Mom said, her voice a little teasing. "It's not like we haven't seen it all before. We saw you do it at the church last year, remember? And it was so beautiful. You were so beautiful. I want to capture that on film, so we can remember it forever."</p>
+<p>"But that was different," I protested, my voice shaking. "That was... that was in the heat of the moment. I wasn't thinking. I can't just... do that on command."</p>
+<p>"Sure you can," Mom said, her voice full of confidence. "You just have to relax and let yourself go. Think about what turns you on, and let your fingers do the rest. It'll be fun, I promise."</p>
+<p>"I... I don't know if I can," I mumbled, my heart pounding in my chest.</p>
+<p>"Well, you're going to have to," Mom said, her voice firm. "Because I'm not taking no for an answer. Now, let's go get your brothers. We have a long day ahead of us."</p>
+<p>I followed her out of my room, my hands covering my breasts and my pussy, my heart pounding in my chest. I couldn't believe she was actually making me do this. It was one thing to do it in the heat of the moment, with a crowd of people watching, but it was another thing entirely to do it on command, in front of my family. It was too much, too intimate, too... weird.</p>
+<p>"Josh! Toby! Time to get up!" Mom called out, knocking on their doors. "It's picture day!"</p>
+<p>I heard them groaning, but then the sound of them getting out of bed. A few minutes later, they came out of their rooms, rubbing their eyes and stretching. They were both wearing just their boxers, and I couldn't help but notice the way their eyes widened when they saw me, standing there completely naked.</p>
+<p>"Whoa, look at you," Josh said, a slow smile spreading across his face. "You're looking good, Jules."</p>
+<p>"Yeah, you're totally rocking those titties," Toby added, his eyes glued to my breasts. I couldn't help but feel a little flutter in my stomach, even though I was totally embarrassed.</p>
+<p>"Alright, you two, that's enough," Mom said, a little sternly. "Now, get dressed. We've got a big day ahead of us."</p>
+<p>They nodded, disappearing back into their rooms to get dressed. I just stood there, feeling awkward and exposed, waiting for them to come back out. My heart was pounding, and my hands were shaking a little. I had a really bad feeling about this.</p>
+<p>When they came back out, they were both dressed and ready to go. Dad was already in the living room, setting up his camera, the big, fancy-looking thing that he was always so proud of. He had it on a tripod, and he was fiddling with the lenses, making sure everything was just right.</p>
+<p>"Ok, Julie, come on over here," he called out, his voice full of excitement. "Let's get started."</p>
+<p>I took a deep breath, my hands trembling as I walked over to him. I could feel my brothers' eyes on me, and I knew they were enjoying this. I could feel the heat rising in my cheeks, and I wished I could just disappear.</p>
+<p>"Now, let's get you into a good position," Dad said, his eyes scanning my body like he was a sculptor, and I was his masterpiece. "How about you sit on the edge of the couch, with your legs crossed?"</p>
+<p>I did as he asked, my heart pounding in my chest. The leather of the couch felt cold against my bare skin, and I shivered a little, pulling my legs up to my chest to try and cover myself.</p>
+<p>"No, no, none of that," Dad said, his voice a little teasing. "We want to see all of you. Uncross your legs, and let them hang over the edge of the couch."</p>
+<p>I did as he asked, my heart beating even faster. I was so exposed, so vulnerable. I could feel the cool air on my naked skin, and I wished I could just melt into the couch and disappear.</p>
+<p>"That's better," Dad said, his voice full of satisfaction. "Now, lean back a little, and arch your back. That's it. Perfect."</p>
+<p>I leaned back, arching my back as he had instructed. I could feel my breasts pushing forward, and I knew that they were on full display. I felt a lump form in my throat, and I had to fight back tears. I had never felt so exposed, so humiliated.</p>
+<p>"Alright, Josh, Toby, come on in," Dad called out. "It's time to get in on the fun."</p>
+<p>My brothers came into the living room, their eyes wide with excitement. They were both dressed in their Sunday best, and they looked so handsome, so normal, standing there, while I was the one who was naked, the one who was on display.</p>
+<p>"Josh, you stand here, on the left side of the couch," Dad instructed, pointing to a spot on the floor. "And Toby, you stand here, on the right side."</p>
+<p>They did as he asked, positioning themselves on either side of the couch. They were both grinning from ear to ear, and I could see the bulges in their pants, and I knew that they were enjoying this. I wanted to scream, to run away, to do anything to escape this nightmare, but I knew it was no use.</p>
+<p>"Now, both of you grab her legs," momma instructed them, "and pull them wide, while Julie shows us how she likes to touch herself."</p>
+<p>I couldn't believe this was happening. I couldn't believe my mother, my own mother, was telling my brothers to hold my legs open while I had to masturbate for a family portrait. I tried to pull my legs closed, but they were too strong. They held my legs wide, and I was so exposed, so vulnerable. I could feel my face burning with shame, and my heart was pounding in my chest.</p>
+<p>"Please, Mom, please, don't make me do this," I begged, tears streaming down my face. "Please."</p>
+<p>"Oh, honey, don't be such a baby," Mom said, her voice a little teasing. "If you can do it in front of the whole church, you can do it in front of your family."</p>
+<p>"But that was different," I sobbed, my body shaking with fear and humiliation. "I was... I was caught up in the moment. I can't just... do it on command."</p>
+<p>"Sure you can," Mom said, her voice firm. "I want you to think about the things that turn you on, and I want you to touch yourself. I want to see you make yourself feel good. And I want your father to capture it on film, so we can remember this beautiful moment forever."</p>
+<p>I felt my pussy starting to get wet, with it so exposed to everyone, and I could feel my nipples getting hard. I was so turned on, and I couldn't stop it, even though I was so embarrassed. I could see the bulge in Josh's pants getting bigger, and I knew that he was getting turned on by this, too.</p>
+<p>"So, are you going to do it?" Josh asked, his voice a little teasing. "Or are we going to have to help you?" He reached out, his hand hovering over my pussy, and I flinched away, my heart pounding in my chest.</p>
+<p>"No, I'll do it," I choked out, my voice shaking. I took a deep breath, trying to steady myself, and then I brought my hand down to my pussy. My fingers were trembling, and I was so nervous, but I knew I had to do it.</p>
+<p>I started to rub myself, my fingers moving in slow, gentle circles. I could feel my pussy getting wetter, and I couldn't stop the little moan that escaped my lips. I was so embarrassed, but I was also so turned on, and I couldn't stop myself. I started to rub a little faster, my fingers slipping and sliding over my wet pussy lips, and I could feel the pressure building inside me. I pinched one of my nipples with my other hand, rolling it between my thumb and forefinger, and I let out another little moan.</p>
+<p>"That's it, Julie," Mom said, her voice a little husky. "Let yourself go. Show us how much you're enjoying this."</p>
+<p>I was so close to the edge, so close to cumming, and I was so turned on, so turned on that I couldn't think straight. I was so lost in the moment, so lost in the pleasure, that I didn't even notice my dad moving closer with the camera. He was trying to get a close-up of my pussy, of my fingers as they moved in and out of me, and he was so close, so close that I could feel his breath on my skin.</p>
+<p>And then, it happened.</p>
+<p>My leg jerked, a sudden, involuntary spasm of pleasure and panic, and my foot flew out, catching the camera. It went flying, landing on the hardwood floor with a sickening crunch. The lens shattered, and the body of the camera was cracked. It was broken, completely and utterly broken.</p>
+<p>And the room went silent.</p>
+<p>Everyone just stared, their eyes wide with shock and horror. My dad's face had gone pale, and he was just standing there, staring at his broken camera, a look of disbelief on his face. I had never seen him look so... devastated.</p>
+<p>"Oh my god," Mom whispered, her hand flying to her mouth.</p>
+<p>"Daddy, I'm so sorry... I..." I started, my voice trembling, but he just held up his hand, silencing me.</p>
+<p>He knelt down, picking up the broken pieces of his camera, his hands shaking. "It's... it's ok," he said, his voice barely a whisper. "It was an accident." He looked at the camera, his eyes filled with sadness, and I felt a lump form in my throat. I had never seen him so sad, and it was all my fault.</p>
+<p>"No, it's not ok," I sobbed, tears streaming down my face. "I broke your favorite camera. I broke it!"</p>
+<p>Dad just shook his head, his shoulders slumping. "It's just a thing, Julia," he said, his voice still barely a whisper. "It can be replaced."</p>
+<p>"I know, but... but it was your favorite," I said, my voice cracking. I felt so guilty, so awful, and I wished I could just go back in time and undo what I had done.</p>
+<p>Dad stood up, his face still pale, but he forced a little smile. "Well, we still need a family portrait," he said, trying to sound cheerful, but I could hear the sadness in his voice. "I guess we'll just have to go to one of those department store places."</p>
+<p>"No," I said, my voice shaking. "I can't. Not like this. Not naked."</p>
+<p>"Oh, yes, you can," Mom said, her voice firm. "You've already come this far, and you're not backing out now. We're getting a family portrait, and you're going to be in it, just like we planned."</p>
+<p>I started to protest, but Mom just shook her head. "No, Julie. We're doing this. It's your fault the camera got broken. Now, go get your shoes on. We're leaving."</p>
+<p>I did as she said, my heart pounding in my chest. I couldn't believe this was happening. I was going to have to go to a department store, naked, and get a family portrait taken. It was my worst nightmare, and it was all my fault.</p>
+<p>My brothers were already waiting by the door, their faces flushed with excitement. They were going to get to see me naked in public, again, and they couldn't wait. I felt a wave of anger wash over me, but I pushed it down. There was no use in fighting it now. I had to accept my punishment, no matter how humiliating it was.</p>
+<p>The drive to the store was quiet, with just the sound of the radio playing softly in the background. I was curled up in the back seat, my knees pulled up to my chest, trying to make myself as small as possible. Josh and Toby were on either side of me, their eyes glued to my naked body, and I could feel their hands "accidentally" brushing against my skin every time we hit a bump. I wanted to scream at them to stop, but I knew it would only make things worse.</p>
+<p>When we got to the mall, I was trembling so hard that I could barely stand up. I felt like everyone was staring at me, judging me, and I just wanted to run away and hide. But Mom had a firm grip on my arm, and she was practically dragging me towards the department store, a bright, fluorescent-lit box of a store that smelled like perfume and desperation.</p>
+<p>"Smile, Julie Jewel," Dad said, his voice a little forced. He was still sad about his camera, and I could see it in his eyes. He was trying to be strong, but he was hurting, and it was all my fault. I tried to smile for him, but it just came out as a grimace.</p>
+<p>We walked through the store, my brothers trailing behind us, their eyes glued to my butt. I could feel the stares of the other shoppers, and I could hear their whispers. I felt like a freak, an exhibit in a sideshow, and I just wanted it to be over.</p>
+<p>"Can I help you?" a cheerful voice asked, and I looked up to see a boy with a mop of curly brown hair and a friendly smile. He was wearing a blue vest with the store's logo on it, and he looked so normal, so... wholesome. And then my heart stopped. It was Kevin. Kevin from my English class. Kevin, the boy I had a huge, massive, world-ending crush on!</p>
+<p>"Hi, we'd like to get a family portrait taken," Mom said, her voice a little too cheerful.</p>
+<p>"Of course," Kevin said, his eyes scanning our family. His eyes lingered on me for a moment, and I felt a blush spread across my cheeks. He had seen me in class, of course, but he had never seen me like this. Never seen me naked. I wanted the floor to open up and swallow me whole.</p>
+<p>"Right this way," he said, leading us to a small studio in the back of the store. It was a bright, sterile room, with white walls and a few different backdrops to choose from. There was a big, professional-looking camera on a tripod, and a bunch of lights set up around it.</p>
+<p>"So, what kind of portrait are we looking for today?" Kevin asked, his eyes still flickering over to me.</p>
+<p>"Something... traditional," Dad said, his voice a little strained. "But with a little... modern twist."</p>
+<p>Kevin nodded, his eyes curious. "Ok, I can do that. Why don't you all just... stand over here, and we'll get started."</p>
+<p>He gestured to a small platform in the center of the room, and we all filed onto it. My parents stood in the middle, with Josh and Toby on either side of them. I was supposed to stand in front of them, but I was so nervous, so embarrassed, that I just stood there, frozen.</p>
+<p>"Come on, Julie Jewel," Dad said, his voice a little gentler this time. "Stand in the middle, with your brothers."</p>
+<p>I took a deep breath, my heart pounding in my chest, and did as he said. I stood in the middle of the platform, my naked body on full display for Kevin to see. I could feel his eyes on me, and I knew that he was trying to figure out what was going on.</p>
+<p>"Ok, great," Kevin said, his voice a little shaky. He was clearly trying to be professional, but I could see the curiosity in his eyes. "Let's just... get everyone situated. Parents in the back, boys on the sides... and, uh, Julie... right in the middle."</p>
+<p>I felt like I was going to faint. I was standing there, completely naked, in the middle of a department store, in front of the boy I had a crush on. It was a nightmare, a total and complete nightmare.</p>
+<p>"Smile for the camera, everyone," Kevin said, his voice a little too cheerful.</p>
+<p>I tried to smile, but it felt more like a grimace. My cheeks were burning, and my hands were shaking. I could feel my brothers' eyes on me, and I knew they were enjoying this.</p>
+<p>"Ok, that's good," Kevin said, adjusting the lens on his camera. "But, uh, I think we need to... to adjust a few things. Let's have Julie, uh, turn a little to the side. And... and maybe put her hands on her hips?"</p>
+<p>I did as he asked, my hands trembling as they came to rest on my hips. I could feel my breasts jiggling as I moved, and I knew that Kevin was getting a good look at them.</p>
+<p>"Good, good," Kevin said, his voice a little shaky. "Now, let's just... let's just have you lean forward a little bit. That's it. Perfect."</p>
+<p>I leaned forward, my breasts hanging down, and I could feel the cool air on my naked skin. I was so embarrassed, so humiliated, and I just wanted it to be over.</p>
+<p>"Ok, I think we're ready," Kevin said, his voice a little shaky. "Just... just look at the camera and smile."</p>
+<p>I took a deep breath, trying to steady myself, and then I looked at the camera and smiled. It was a weak, watery smile, but it was the best I could do.</p>
+<p>"Perfect," Kevin said, his voice full of admiration. "Now, let's just get a few more shots, and then we'll be done."</p>
+<p>He moved around the studio, adjusting the lights and the camera, and I just stood there, my naked body on display. I could feel his eyes on me, and I knew that he was enjoying this, even though he was trying to hide it.</p>
+<p>"Ok, one more shot," Kevin said, his voice a little husky. "This time, I want you to... to put your hands behind your back."</p>
+<p>My heart sank. I couldn't believe he was asking me to do that. It was one thing to be naked in front of him, but it was another thing entirely to put my hands behind my back, to leave myself so completely and utterly exposed. I looked over at my mom, my eyes pleading with her, but she just shook her head, her expression firm.</p>
+<p>"Come on, Julie Jewel," she said, her voice a little teasing. "It's just a picture. It's not a big deal."</p>
+<p>Tears welled up in my eyes, but I blinked them back. I had to do this. I had to get through this. I took a deep breath, my hands trembling as I brought them behind my back. I could feel my breasts pushing forward, and I knew that they were on full display. I felt a lump form in my throat, and I had to fight back the urge to cover myself.</p>
+<p>"Good, good," Kevin said, his eyes wide with appreciation. He was trying to be professional, but I could see the desire in his eyes, and it made my stomach do a little flip. "Now, just... just arch your back a little bit. And... and maybe tilt your head to the side."</p>
+<p>I did as he asked, my body shaking with a mixture of fear and arousal. I couldn't believe this was happening. I was standing there, completely naked, in the middle of a department store, posing for a picture for the boy I had a crush on. It was a dream come true, and a nightmare all at the same time.</p>
+<p>"Alright, for these next few pictures, we wanted Julie doing something a little more... intimate," momma said. She was talking about me like I wasn't even there, like I was just a doll she could dress up and pose however she wanted.</p>
+<p>My blood ran cold. "No," I whispered, shaking my head. "Mom, please, no."</p>
+<p>"Oh, come on, honey," Mom said, her voice a little teasing. "You were doing so well. Let's just... let's try a few different poses. I'm sure Kevin here won't mind."</p>
+<p>"What kind of poses?" Kevin asked, his voice a little shaky. He was clearly trying to be professional, but I could see the curiosity in his eyes.</p>
+<p>"Well," Mom said, her voice full of mischief. "We were thinking of having Julie... touch herself."</p>
+<p>Kevin's eyes went wide, and he almost dropped his camera. "You... you want me to take pictures of her... of her doing that? Here? In the store?"</p>
+<p>"Of course," Mom said, her voice full of confidence. "It's for a family portrait. We want to capture her in her most natural, most beautiful state. And that, my dear boy, is when she's pleasuring herself."</p>
+
+                <div class="decorative-divider">🍂 🍁 🍂</div>
+
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Copyright 2024 by SuperEvil, all rights reserved</p>
+        </div>
+    </div>
+
+    <script>
+        // Create falling leaves animation
+        function createLeaf() {
+            const leaf = document.createElement('div');
+            leaf.className = 'leaf';
+            leaf.innerHTML = Math.random() > 0.5 ? '🍂' : '🍁';
+            leaf.style.left = Math.random() * 100 + '%';
+            leaf.style.animationDuration = (Math.random() * 10 + 15) + 's';
+            leaf.style.opacity = Math.random() * 0.5 + 0.3;
+            document.body.appendChild(leaf);
+
+            setTimeout(() => {
+                leaf.remove();
+            }, 25000);
+        }
+
+        // Generate leaves periodically
+        setInterval(createLeaf, 3000);
+        
+        // Create initial leaves
+        for (let i = 0; i < 5; i++) {
+            setTimeout(createLeaf, i * 600);
+        }
+    </script>
+</body>
+</html>

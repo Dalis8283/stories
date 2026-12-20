@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="book.png">
+    <title>The Family Tradition: Picture Day</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #CD853F 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #2c1810;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 248, 240, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(to right, #8B4513, #A0522D);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '🍂';
+            position: absolute;
+            font-size: 100px;
+            opacity: 0.1;
+            top: -20px;
+            left: 20px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .header::after {
+            content: '🦃';
+            position: absolute;
+            font-size: 80px;
+            opacity: 0.1;
+            bottom: -10px;
+            right: 30px;
+            animation: float 5s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        h1 {
+            color: #fff8dc;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .author {
+            color: #ffd89b;
+            font-style: italic;
+            font-size: 1.1em;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .overview {
+            background: linear-gradient(to bottom, #fff8dc, #faebd7);
+            padding: 25px;
+            border-left: 5px solid #8B4513;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .overview h2 {
+            color: #8B4513;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .overview h2::before {
+            content: '🍁';
+            font-size: 1.2em;
+        }
+
+        .overview p {
+            line-height: 1.8;
+            color: #4a3728;
+            text-align: justify;
+        }
+
+        .story-content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: inset 0 0 20px rgba(139, 69, 19, 0.05);
+        }
+
+        .story-content h3 {
+            color: #8B4513;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #CD853F;
+            padding-bottom: 10px;
+        }
+
+        .story-content p {
+            line-height: 1.9;
+            margin-bottom: 20px;
+            text-align: justify;
+            color: #3a2a1f;
+        }
+
+        .decorative-divider {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.5em;
+            color: #CD853F;
+        }
+
+        .footer {
+            background: #8B4513;
+            padding: 20px;
+            text-align: center;
+            color: #fff8dc;
+            font-size: 0.9em;
+        }
+
+        /* Autumn leaves decoration */
+        .leaf {
+            position: fixed;
+            top: -50px;
+            animation: fall linear infinite;
+            pointer-events: none;
+            font-size: 30px;
+            z-index: 0;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px 15px;
+            }
+            
+            .overview, .story-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Family Tradition Picture Day 04c</h1>
+            <p class="author">by SuperEvil</p>
+        </div>
+
+        <div class="content">
+            <div class="overview">
+                <h2>Description</h2>
+                <p>
+                    After a heated argument where then 8-year-old Julie refuses to wear the
+                    new dress her mom bought for their family Christmas portrait, her mom
+                    makes her choose. Either she can wear the dress, or she can go naked
+                    for the picture, but if she goes naked, she'll have to go naked for
+                    every Christmas portrait from then on. Julie decides to go naked, a
+                    choice she will come to regret more and more as the years go on.
+                </p>
+            </div>
+
+            <div class="story-content">
+                <h3>Chapter 4c</h3>
+<p>My heart stopped. My blood ran cold. I couldn't breathe. I wanted to turn and run, but my feet felt like they were stuck in cement. My cousin Katelyn and my Aunt Eileen were standing right there, not more than ten feet away, and they were staring right at me, with these huge grins on their faces. It was like they had caught me doing something naughty, something wrong, naked in a department store, with my mom, and the boy I had a crush on. I was so embarrassed, I thought I was going to pass out right there in the middle of the store.</p>
+<p>"Julie!" Katelyn ran over and hugged me, her arms wrapping around my naked body. I could feel her clothes against my skin, and it made me feel even more exposed and vulnerable. "It's so good to see you out and about on picture day! How are you?"</p>
+<p>"I... I'm fine," I stammered, my voice barely audible. I was so embarrassed, I couldn't even look her in the eye.</p>
+<p>"Katelyn! Eileen! What a lovely surprise!" Mom said, her voice dripping with sweetness. "What are you two doing here?"</p>
+<p>"Black Friday shopping," my aunt answered, her eyes twinkling with mischief. "We couldn't pass up the deals, could we? But it looks like we stumbled upon a much more interesting spectacle than we bargained for. Isn't that right, Katelyn?"</p>
+<p>Katelyn nodded, her eyes locked onto my naked body. "Yeah, I can't believe Julie's at the store like this," she said, her voice full of mock amazement. "I mean, last year, collecting donations for the church was one thing, but this... Aren't you worried you're going to get kicked out of here, Julie?" She asked, sounding a little too innocent.</p>
+<p>"Oh, nonsense," Mom said, waving her hand dismissively. "It's totally fine. In fact, Kevin here is our guide. He works here," She pointed to him, and he looked a little flustered.</p>
+<p>"Kevin!" Katelyn's eyes lit up even more, if that was even possible. "You're here too, and with Julie, on picture day. My, my, my, what you must think of her now," she teased. I could tell she was loving this, me, naked in front of one of my classmates, and a male classmate at that. I could feel my face burning with shame, and I wanted to disappear.</p>
+<p>"Hey, Katelyn," Kevin said, his voice a little shaky. "I... I'm just helping Julie and her mom find some new bras for her,” he added quickly, as if that would make it any better.</p>
+<p>"A new bra?" Katelyn said, her eyebrows shooting up. "So you are going to try some on? Oh, that will be so much fun! I've never seen someone try on a bra while completely naked before. It's like, the ultimate fashion show!" She was grinning from ear to ear, and I wanted to strangle her.</p>
+<p>"I'm not trying anything on," I said, my voice trembling with anger and humiliation. "I'm not allowed to try on clothes today. I have to stay naked."</p>
+<p>"Oh, right, I forgot. Picture day means no clothes for you, all day. How could I forget such a wonderful tradition?" She rolled her eyes, but I could see the excitement in them.</p>
+<p>"Well, why don't you and Kevin help Julie pick something out, Katelyn. You have a great eye for fashion, and I'm sure Kevin would love your opinion," Mom said, her voice sickly sweet. "Eileen and I can chat about old times, and you kids can have some fun."</p>
+<p>"Sounds great," Aunt Eileen said, her voice full of amusement. "Come on, Dana. Let's grab a coffee and catch up."</p>
+<p>I watched in horror as Mom and Aunt Eileen walked away, leaving me alone with Katelyn and Kevin. I was stuck here, with my worst enemy and my biggest crush, and I had to let them pick out bras for me, even though I wasn't allowed to try them on. This was a nightmare.</p>
+<p>"So, Julie," Katelyn said, turning to me with a wicked grin on her face. "What kind of bras do you like? Or should I say, what kind does Kevin like?" She looked over at him, batting her eyelashes.</p>
+<p>"Uh, I don't know," Kevin stammered, his face turning bright red. "I mean, whatever Julie likes, I guess."</p>
+<p>"Oh, come on, Kevin," Katelyn said, stepping closer to him. "You must have some opinions. I mean, you can clearly see the shape of her breasts, and how they're situated on her chest. That's a whole lot more than you usually have to go on, right? So, tell me, what do you think she should wear? Lacy? Push-up? Strapless? Or maybe nothing at all?" She laughed at her own joke, and I wanted to scream.</p>
+<p>"I... I don't know," Kevin said, his eyes darting between me and Katelyn. He looked so intrigued, and that made me feel even more embarrassed. "I guess... I guess something with good support? She's a 34D. I measured myself," he added quickly, as if that would make it less weird.</p>
+<p>"Wow, you measured her yourself? How fun! So that must mean you had your hands all over her chest, huh? Did you enjoy that, Julie? Did you like having Kevin's hands on your boobs?" Katelyn was relentless, and I could feel my face getting hotter and hotter. I didn't know what to say, how to react. I just stood there, naked and helpless, while my cousin teased me in front of the boy I liked.</p>
+<p>"Katelyn, stop it," I finally managed to say, my voice barely above a whisper. "Please, don't."</p>
+<p>"Why? What's wrong, Julie? Can't handle a little teasing? You're such a baby sometimes. You should be proud of your body, and proud of the attention it gets. Isn't that right, Kevin? Not all of us can look as stylish as me. Some girls need to use their other assets to get attention." She looked at him with a coy smile, and I felt a surge of jealousy and anger. How dare she flirt with him, right in front of me?</p>
+<p>"Uh, I think... I think you both look great," Kevin said, trying to be diplomatic. "I mean, Julie's really pretty, and Katelyn, you're really pretty too."</p>
+<p>"Oh, thank you, Kevin," Katelyn said, fluttering her eyelashes again. "You're so sweet. But I think we're here to focus on Julie, aren't we? So, let's find some bras for her, shall we? Something that will make her feel comfortable and confident, even though she's naked as a jaybird." She giggled, and I wanted to punch her.</p>
+<p>"Why don't you try this on?" Katelyn said, holding up a tiny little pink bra and panty set. It was so small, so skimpy, that it looked like something a doll would wear. "I bet this would look amazing on you, with your... natural beauty." She smirked, and I felt a new wave of shame wash over me.</p>
+<p>"I can't try it on," I reminded her, trying to keep my voice steady. "Remember?"</p>
+<p>"Oh, right, right," Katelyn said, pretending to forget. "Well, then, why don't you just hold it up against yourself, and we can imagine how it would look. Oh, wait, you're not allowed," she giggled, her voice dripping with fake sweetness, as I reached for the hanger. "No clothes for Julie today, remember? Poor you. I guess you'll just have to imagine what it would feel like, all soft and lacy against your skin. You know, like a normal girl gets to wear."</p>
+<p>She was so infuriating, so cruel, and I wanted to cry. But I wouldn't give her the satisfaction. I was not going to let her break me. I was going to survive this, no matter how humiliating it was. I just had to remember, it was just one day. One day out of the year. Tomorrow, I could wear clothes again, and forget all about this. Maybe.</p>
+<p>"It's not funny," I mumbled, my voice barely a whisper. I wanted to sound strong, but I just sounded pathetic.</p>
+<p>"No, you're right," Katelyn said, her voice full of mock sympathy. "It's not funny at all. It's actually kind of sad. I mean, look at you. You're all naked and... and... exposed. And I'm standing here, fully dressed, holding this cute little outfit. It's almost... unfair." She held the bra up to her own chest, preening a little. "This would look so good on me. Don't you think so, Kevin?"</p>
+<p>"Maybe if you actually had some breasts," I said, my voice trembling with anger. I knew it was low, to insult her like that, but I was so mad, I couldn't help it. I just wanted to hurt her like she was hurting me.</p>
+<p>Katelyn's eyes flashed, and she looked like she wanted to slap me. But then she smiled, a cold, calculating smile, and I knew I had made a mistake. "Oh, Julie. That's no way to talk to your cousin. Especially when she's just trying to help you. I'm trying to make you feel better about your... situation, and you throw it back in my face. That's not very nice." She shook her head, like I was the one being rude. "But, you know what? I forgive you. Because I know you're just upset. And I know why." She leaned in close, her voice barely audible. "You're upset because you're not just naked. You're naked and turned on. I can see it, Julie. I can see how wet you are, how your nipples are so hard. You like this, don't you? You like being humiliated. You like being exposed in front of Kevin. It makes you feel all tingly and warm inside, doesn't it?"</p>
+<p>I gasped, my eyes wide with shock. How did she know? How could she tell? I felt a fresh wave of embarrassment wash over me, and I wanted to run away and hide forever. But I was rooted to the spot, my feet unable to move. I just stood there, naked and ashamed, while my cousin and my crush looked at me, their eyes full of judgment and desire.</p>
+<p>"Are you turned on again, Julie?" Kevin asked, a delighted horny grin forming on his face. "I thought after your performance earlier, you'd be too tired to get worked up again."</p>
+<p>"What do you mean performance?" Katelyn asked, her eyes narrowing as she looked between us.</p>
+<p>"Oh, I took some pictures of Julie before you got here," Kevin answered, looking proud of himself. "She was... she was touching herself for the last set."</p>
+<p>"Is that true?" Katelyn gasped, her hand covering her mouth. "You played with yourself in front of Kevin? And you let him take pictures? Oh my god, Julie, you're such a slut! You're worse than I thought!" She was practically squealing with delight, and I wanted to die.</p>
+<p>"Katelyn, shut up," I said, shaking with anger. "It wasn't like that. It was a... it was a family thing. It was just..."</p>
+<p>"Oh, save it, Julia," Katelyn said, rolling her eyes. "We all know what you are. You're a horny little exhibitionist, and you love being naked in front of people. You love the attention, the stares, the whispers. And you especially love it when it's someone you like, like Kevin here. You just can't get enough of it, can you?" She looked at me with a smug smile, and I felt tears stinging my eyes.</p>
+<p>"That's not true," I whispered, my voice breaking. "It's not what you think."</p>
+<p>"Oh, really?" Katelyn said, raising an eyebrow. "Then why are your nipples so hard? Why are your legs all slick with juices? I can see it from here. You're dripping wet, just like you were in front of the church last year. You're a naughty slutty girl, Julie."</p>
+<p>"Screw you, Katelyn! I don't have to stand here and listen to this!" I turned and stomped out the aisle, only to bump into a very large, and very angry looking woman. The store manager. And she didn't look like she was here to give me a discount.</p>
+
+                <div class="decorative-divider">🍂 🍁 🍂</div>
+
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Copyright 2024 by SuperEvil, all rights reserved</p>
+        </div>
+    </div>
+
+    <script>
+        // Create falling leaves animation
+        function createLeaf() {
+            const leaf = document.createElement('div');
+            leaf.className = 'leaf';
+            leaf.innerHTML = Math.random() > 0.5 ? '🍂' : '🍁';
+            leaf.style.left = Math.random() * 100 + '%';
+            leaf.style.animationDuration = (Math.random() * 10 + 15) + 's';
+            leaf.style.opacity = Math.random() * 0.5 + 0.3;
+            document.body.appendChild(leaf);
+
+            setTimeout(() => {
+                leaf.remove();
+            }, 25000);
+        }
+
+        // Generate leaves periodically
+        setInterval(createLeaf, 3000);
+        
+        // Create initial leaves
+        for (let i = 0; i < 5; i++) {
+            setTimeout(createLeaf, i * 600);
+        }
+    </script>
+</body>
+</html>
